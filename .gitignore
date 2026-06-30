@@ -1,0 +1,27 @@
+build/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.o
+*.a
+.DS_Store
+.vscode/
+.idea/
+*.swp
+.venv/
+.seb/
+
+# Eval assets delivered via the platform, not the forkable repo
+documents/
+hardware/
+
+# KiCad
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-backups/
+fp-info-cache
+*.bak
+*.000
+*.net
+*.xml
